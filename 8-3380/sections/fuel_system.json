@@ -1,0 +1,107 @@
+{
+ "sectionTitle": "Fuel System (Tractor)",
+ "breadcrumb": "Fuel System (Tractor)",
+ "catalogLabel": "Catalog 8-3380",
+ "modelNumbers": "Catalog 8-3380 — Ingersoll 316LGT Compact Tractor",
+ "diagramUrl": "https://cdn.jsdelivr.net/gh/ingersollsteve90-ux/ingersoll-catalog-diagrams@main/8-3380/fuel_system.jpg",
+ "hotspots": [
+  {
+   "ref": "1",
+   "x": 43.91,
+   "y": 7.9,
+   "partNo": "C48244",
+   "desc": "CAP - fuel tank",
+   "reqd": "1"
+  },
+  {
+   "ref": "2",
+   "x": 58.75,
+   "y": 57.9,
+   "partNo": "C28962",
+   "desc": "RETAINER - fuel line",
+   "reqd": "1"
+  },
+  {
+   "ref": "3",
+   "x": 40.28,
+   "y": 73.0,
+   "partNo": "NSS",
+   "desc": "HOSE - fuel line 45” (use C28937 (50”) cut to length)",
+   "reqd": "1"
+  },
+  {
+   "ref": "4",
+   "x": 14.84,
+   "y": 18.4,
+   "partNo": "C48228",
+   "desc": "TANK ASSEMBLY - fuel",
+   "reqd": "1"
+  },
+  {
+   "ref": "5",
+   "x": 25.06,
+   "y": 63.7,
+   "partNo": "C43053",
+   "desc": "FITTING - hose",
+   "reqd": "1"
+  },
+  {
+   "ref": "6",
+   "x": 93.42,
+   "y": 78.1,
+   "partNo": "NSS",
+   "desc": "HOSE - fuel line 14” (use C28937 (50”) cut to length)",
+   "reqd": "1"
+  },
+  {
+   "ref": "7",
+   "x": 81.93,
+   "y": 30.3,
+   "partNo": "C23527",
+   "desc": "LINER - tank",
+   "reqd": "1"
+  },
+  {
+   "ref": "8",
+   "x": 15.63,
+   "y": 71.2,
+   "partNo": "C47205",
+   "desc": "CUSHION - fuel tank",
+   "reqd": "2"
+  },
+  {
+   "ref": "9",
+   "x": 31.15,
+   "y": 67.9,
+   "partNo": "C32376",
+   "desc": "CLAMP - hose 1/2”",
+   "reqd": "4"
+  },
+  {
+   "ref": "9",
+   "x": 56.29,
+   "y": 85.6,
+   "partNo": "C32376",
+   "desc": "CLAMP - hose 1/2”",
+   "reqd": "4"
+  },
+  {
+   "ref": "9",
+   "x": 80.16,
+   "y": 80.9,
+   "partNo": "C32376",
+   "desc": "CLAMP - hose 1/2”",
+   "reqd": "4"
+  },
+  {
+   "ref": "10",
+   "x": 62.97,
+   "y": 89.5,
+   "partNo": "C31978",
+   "desc": "FILTER - fuel",
+   "reqd": "1"
+  }
+ ],
+ "footnotes": "",
+ "dotSizePct": 3.45
+}

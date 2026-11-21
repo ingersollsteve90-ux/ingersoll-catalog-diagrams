@@ -1,0 +1,107 @@
+{
+ "sectionTitle": "PTO Electric Clutch",
+ "breadcrumb": "PTO Electric Clutch",
+ "catalogLabel": "Catalog 8-3380",
+ "modelNumbers": "Catalog 8-3380 — Ingersoll 316LGT Compact Tractor",
+ "diagramUrl": "https://cdn.jsdelivr.net/gh/ingersollsteve90-ux/ingersoll-catalog-diagrams@main/8-3380/pto_electric_clutch.jpg",
+ "hotspots": [
+  {
+   "ref": "1",
+   "x": 35.83,
+   "y": 22.33,
+   "partNo": "C48055",
+   "desc": "CLUTCH - PTO",
+   "reqd": "1"
+  },
+  {
+   "ref": "1",
+   "x": 65.41,
+   "y": 81.14,
+   "partNo": "C48055",
+   "desc": "CLUTCH - PTO",
+   "reqd": "1"
+  },
+  {
+   "ref": "2",
+   "x": 91.97,
+   "y": 65.26,
+   "partNo": "NSS",
+   "desc": "ARMATURE - clutch",
+   "reqd": "1"
+  },
+  {
+   "ref": "3",
+   "x": 78.89,
+   "y": 51.4,
+   "partNo": "NSS",
+   "desc": "ROTOR - clutch",
+   "reqd": "1"
+  },
+  {
+   "ref": "4",
+   "x": 70.49,
+   "y": 35.13,
+   "partNo": "NSS",
+   "desc": "FIELD - clutch",
+   "reqd": "1"
+  },
+  {
+   "ref": "5",
+   "x": 74.2,
+   "y": 40.91,
+   "partNo": "C32381",
+   "desc": "KIT - spring and nut",
+   "reqd": "1"
+  },
+  {
+   "ref": "6",
+   "x": 28.51,
+   "y": 79.88,
+   "partNo": "C47863",
+   "desc": "BRACKET - anti-rotation",
+   "reqd": "1"
+  },
+  {
+   "ref": "7",
+   "x": 43.84,
+   "y": 46.01,
+   "partNo": "114-203",
+   "desc": "BOLT - 3/8” - 24 x 1-1/2” (use 31 ft. lbs. torque)",
+   "reqd": "1"
+  },
+  {
+   "ref": "8",
+   "x": 39.05,
+   "y": 41.1,
+   "partNo": "192-21",
+   "desc": "LOCKWASHER - 3/8”",
+   "reqd": "1"
+  },
+  {
+   "ref": "9",
+   "x": 20.5,
+   "y": 14.25,
+   "partNo": "C31614",
+   "desc": "SPACER - clutch",
+   "reqd": "1"
+  },
+  {
+   "ref": "10",
+   "x": 36.42,
+   "y": 34.84,
+   "partNo": "C31615",
+   "desc": "WASHER - clamping",
+   "reqd": "1"
+  },
+  {
+   "ref": "11",
+   "x": 5.47,
+   "y": 33.11,
+   "partNo": "C31976",
+   "desc": "KEY - 1/4” x 1/4” x 1-1/4”",
+   "reqd": "1"
+  }
+ ],
+ "footnotes": "",
+ "dotSizePct": 2.93
+}

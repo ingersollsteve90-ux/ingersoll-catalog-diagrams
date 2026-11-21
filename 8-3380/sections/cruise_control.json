@@ -1,0 +1,395 @@
+{
+ "sectionTitle": "Cruise Control",
+ "breadcrumb": "Cruise Control",
+ "catalogLabel": "Catalog 8-3380",
+ "modelNumbers": "Catalog 8-3380 — Ingersoll 316LGT Compact Tractor",
+ "diagramUrl": "https://cdn.jsdelivr.net/gh/ingersollsteve90-ux/ingersoll-catalog-diagrams@main/8-3380/cruise_control.jpg",
+ "hotspots": [
+  {
+   "ref": "1",
+   "x": 40.35,
+   "y": 80.13,
+   "partNo": "C48141",
+   "desc": "PEDAL - travel, foot",
+   "reqd": "1"
+  },
+  {
+   "ref": "2",
+   "x": 58.3,
+   "y": 75.67,
+   "partNo": "132-310",
+   "desc": "PIN - cotter 1/8” x 1”",
+   "reqd": "1"
+  },
+  {
+   "ref": "3",
+   "x": 55.04,
+   "y": 78.45,
+   "partNo": "195-533",
+   "desc": "WASHER - .531” x 1.062” x .097”",
+   "reqd": "1"
+  },
+  {
+   "ref": "4",
+   "x": 52.38,
+   "y": 71.8,
+   "partNo": "C48145",
+   "desc": "LINK - travel/cruise",
+   "reqd": "1"
+  },
+  {
+   "ref": "5",
+   "x": 76.44,
+   "y": 70.41,
+   "partNo": "C48066",
+   "desc": "SPACER - .344” x .50” x .21”",
+   "reqd": "2"
+  },
+  {
+   "ref": "6",
+   "x": 80.87,
+   "y": 68.72,
+   "partNo": "195-2175",
+   "desc": "WASHER - .344” x 1.25” x .075”",
+   "reqd": "2"
+  },
+  {
+   "ref": "7",
+   "x": 88.86,
+   "y": 74.97,
+   "partNo": "192-20",
+   "desc": "LOCKWASHER - 5/16”",
+   "reqd": "2"
+  },
+  {
+   "ref": "8",
+   "x": 88.27,
+   "y": 67.63,
+   "partNo": "113-102",
+   "desc": "BOLT - 5/16” - 18 x 3/4”",
+   "reqd": "4"
+  },
+  {
+   "ref": "8",
+   "x": 36.21,
+   "y": 9.78,
+   "partNo": "113-102",
+   "desc": "BOLT - 5/16” - 18 x 3/4”",
+   "reqd": "4"
+  },
+  {
+   "ref": "8",
+   "x": 47.85,
+   "y": 17.32,
+   "partNo": "113-102",
+   "desc": "BOLT - 5/16” - 18 x 3/4”",
+   "reqd": "4"
+  },
+  {
+   "ref": "9",
+   "x": 73.38,
+   "y": 87.38,
+   "partNo": "C15564",
+   "desc": "SPRING - compression",
+   "reqd": "1"
+  },
+  {
+   "ref": "10",
+   "x": 92.9,
+   "y": 81.13,
+   "partNo": "C48223",
+   "desc": "BRACKET - spring stop",
+   "reqd": "1"
+  },
+  {
+   "ref": "11",
+   "x": 82.75,
+   "y": 95.22,
+   "partNo": "121-21",
+   "desc": "BOLT - 1/4” - 20 x 1/2” flange",
+   "reqd": "2"
+  },
+  {
+   "ref": "12",
+   "x": 73.97,
+   "y": 18.21,
+   "partNo": "C48151",
+   "desc": "ROD - cruise actuator",
+   "reqd": "1"
+  },
+  {
+   "ref": "13",
+   "x": 72.2,
+   "y": 8.29,
+   "partNo": "195-518",
+   "desc": "WASHER - .218” x .625”",
+   "reqd": "1"
+  },
+  {
+   "ref": "14",
+   "x": 84.42,
+   "y": 21.98,
+   "partNo": "132-320",
+   "desc": "PIN - cotter 3/32” x .750”",
+   "reqd": "3"
+  },
+  {
+   "ref": "14",
+   "x": 54.65,
+   "y": 55.72,
+   "partNo": "132-320",
+   "desc": "PIN - cotter 3/32” x .750”",
+   "reqd": "3"
+  },
+  {
+   "ref": "14",
+   "x": 65.89,
+   "y": 68.72,
+   "partNo": "132-320",
+   "desc": "PIN - cotter 3/32” x .750”",
+   "reqd": "3"
+  },
+  {
+   "ref": "15",
+   "x": 85.31,
+   "y": 13.35,
+   "partNo": "C30827",
+   "desc": "SPRING - compression",
+   "reqd": "1"
+  },
+  {
+   "ref": "16",
+   "x": 68.45,
+   "y": 66.74,
+   "partNo": "195-518",
+   "desc": "WASHER - .281” x .625”",
+   "reqd": "2"
+  },
+  {
+   "ref": "16",
+   "x": 58.3,
+   "y": 54.43,
+   "partNo": "195-518",
+   "desc": "WASHER - .281” x .625”",
+   "reqd": "2"
+  },
+  {
+   "ref": "17",
+   "x": 76.63,
+   "y": 61.68,
+   "partNo": "C48154",
+   "desc": "PAWL - cruise control",
+   "reqd": "1"
+  },
+  {
+   "ref": "18",
+   "x": 76.73,
+   "y": 52.75,
+   "partNo": "113-102",
+   "desc": "BOLT - 5/16” - 18 x 3/4”",
+   "reqd": "1"
+  },
+  {
+   "ref": "19",
+   "x": 57.11,
+   "y": 41.63,
+   "partNo": "C48157",
+   "desc": "ROD - cruise deactuator",
+   "reqd": "1"
+  },
+  {
+   "ref": "20",
+   "x": 33.65,
+   "y": 49.17,
+   "partNo": "111-111",
+   "desc": "BOLT - carriage 1/4” - 20 x 1”",
+   "reqd": "1"
+  },
+  {
+   "ref": "21",
+   "x": 53.86,
+   "y": 31.11,
+   "partNo": "195-102",
+   "desc": "WASHER - .312” x .750” x .062”",
+   "reqd": "2"
+  },
+  {
+   "ref": "21",
+   "x": 72.59,
+   "y": 14.34,
+   "partNo": "195-102",
+   "desc": "WASHER - .312” x .750” x .062”",
+   "reqd": "2"
+  },
+  {
+   "ref": "22",
+   "x": 56.23,
+   "y": 27.44,
+   "partNo": "131-71",
+   "desc": "NUT - 1/4” - 20 lock",
+   "reqd": "1"
+  },
+  {
+   "ref": "23",
+   "x": 49.92,
+   "y": 33.0,
+   "partNo": "C42895",
+   "desc": "BUSHING - .250” x .502” x .250”",
+   "reqd": "1"
+  },
+  {
+   "ref": "24",
+   "x": 13.24,
+   "y": 40.04,
+   "partNo": "C48213",
+   "desc": "STRAP - guide, reverse link",
+   "reqd": "2"
+  },
+  {
+   "ref": "25",
+   "x": 19.95,
+   "y": 51.85,
+   "partNo": "C48066",
+   "desc": "SPACER - .344” x .50” x .21”",
+   "reqd": "4"
+  },
+  {
+   "ref": "25",
+   "x": 11.96,
+   "y": 34.69,
+   "partNo": "C48066",
+   "desc": "SPACER - .344” x .50” x .21”",
+   "reqd": "4"
+  },
+  {
+   "ref": "25",
+   "x": 30.3,
+   "y": 26.55,
+   "partNo": "C48066",
+   "desc": "SPACER - .344” x .50” x .21”",
+   "reqd": "4"
+  },
+  {
+   "ref": "25",
+   "x": 27.24,
+   "y": 13.35,
+   "partNo": "C48066",
+   "desc": "SPACER - .344” x .50” x .21”",
+   "reqd": "4"
+  },
+  {
+   "ref": "26",
+   "x": 25.66,
+   "y": 49.87,
+   "partNo": "113-103",
+   "desc": "BOLT - 5/16” - 18 x 1”",
+   "reqd": "1"
+  },
+  {
+   "ref": "27",
+   "x": 16.0,
+   "y": 53.64,
+   "partNo": "131-176",
+   "desc": "NUT - 5/16” - 18 lock",
+   "reqd": "1"
+  },
+  {
+   "ref": "28",
+   "x": 29.02,
+   "y": 24.07,
+   "partNo": "C48064",
+   "desc": "LINK - forward travel",
+   "reqd": "1"
+  },
+  {
+   "ref": "29",
+   "x": 17.38,
+   "y": 37.96,
+   "partNo": "C48065",
+   "desc": "LINK - reverse travel",
+   "reqd": "1"
+  },
+  {
+   "ref": "30",
+   "x": 41.73,
+   "y": 13.65,
+   "partNo": "111-132",
+   "desc": "BOLT - carriage 5/16” - 18 x 3/4”",
+   "reqd": "1"
+  },
+  {
+   "ref": "31",
+   "x": 15.12,
+   "y": 22.08,
+   "partNo": "195-521",
+   "desc": "WASHER - .344” x .688”",
+   "reqd": "4"
+  },
+  {
+   "ref": "31",
+   "x": 40.95,
+   "y": 19.9,
+   "partNo": "195-521",
+   "desc": "WASHER - .344” x .688”",
+   "reqd": "4"
+  },
+  {
+   "ref": "31",
+   "x": 30.3,
+   "y": 11.17,
+   "partNo": "195-521",
+   "desc": "WASHER - .344” x .688”",
+   "reqd": "4"
+  },
+  {
+   "ref": "32",
+   "x": 7.03,
+   "y": 35.88,
+   "partNo": "131-C2",
+   "desc": "NUT - 5/16” - 18 flange lock",
+   "reqd": "3"
+  },
+  {
+   "ref": "32",
+   "x": 21.23,
+   "y": 16.33,
+   "partNo": "131-C2",
+   "desc": "NUT - 5/16” - 18 flange lock",
+   "reqd": "3"
+  },
+  {
+   "ref": "32",
+   "x": 24.28,
+   "y": 27.74,
+   "partNo": "131-C2",
+   "desc": "NUT - 5/16” - 18 flange lock",
+   "reqd": "3"
+  },
+  {
+   "ref": "33",
+   "x": 73.58,
+   "y": 5.02,
+   "partNo": "C48153",
+   "desc": "KNOB - cruise control",
+   "reqd": "1"
+  },
+  {
+   "ref": "34",
+   "x": 27.24,
+   "y": 84.8,
+   "partNo": "C31975",
+   "desc": "PAD - travel pedal",
+   "reqd": "1"
+  },
+  {
+   "ref": "35",
+   "x": 56.67,
+   "y": 12.0,
+   "partNo": "C48164",
+   "desc": "SHAFT - clutch/brake",
+   "reqd": "1"
+  }
+ ],
+ "footnotes": "",
+ "dotSizePct": 3.2
+}

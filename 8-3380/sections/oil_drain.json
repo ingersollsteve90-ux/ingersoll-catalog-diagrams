@@ -1,0 +1,27 @@
+{
+ "sectionTitle": "Oil Drain",
+ "breadcrumb": "Oil Drain",
+ "catalogLabel": "Catalog 8-3380",
+ "modelNumbers": "Catalog 8-3380 — Ingersoll 316LGT Compact Tractor",
+ "diagramUrl": "https://cdn.jsdelivr.net/gh/ingersollsteve90-ux/ingersoll-catalog-diagrams@main/8-3380/oil_drain.jpg",
+ "hotspots": [
+  {
+   "ref": "1",
+   "x": 43.9,
+   "y": 20.8,
+   "partNo": "218-5154",
+   "desc": "PLUG - oil drain",
+   "reqd": "1"
+  },
+  {
+   "ref": "2",
+   "x": 81.93,
+   "y": 53.38,
+   "partNo": "C37148",
+   "desc": "NIPPLE - pipe",
+   "reqd": "1"
+  }
+ ],
+ "footnotes": "",
+ "dotSizePct": 9.51
+}

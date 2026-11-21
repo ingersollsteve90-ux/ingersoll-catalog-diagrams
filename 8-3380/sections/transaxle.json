@@ -1,0 +1,199 @@
+{
+ "sectionTitle": "Transaxle",
+ "breadcrumb": "Transaxle",
+ "catalogLabel": "Catalog 8-3380",
+ "modelNumbers": "Catalog 8-3380 — Ingersoll 316LGT Compact Tractor",
+ "diagramUrl": "https://cdn.jsdelivr.net/gh/ingersollsteve90-ux/ingersoll-catalog-diagrams@main/8-3380/transaxle.jpg",
+ "hotspots": [
+  {
+   "ref": "1",
+   "x": 74.9,
+   "y": 54.5,
+   "partNo": "C48181",
+   "desc": "TRANSAXLE - hydrostat (HYDRO-GEAR Model 319-3000 Spec. 033629)*",
+   "reqd": "1"
+  },
+  {
+   "ref": "2",
+   "x": 11.0,
+   "y": 61.8,
+   "partNo": "C48184",
+   "desc": "LATCH - free wheel",
+   "reqd": "1"
+  },
+  {
+   "ref": "3",
+   "x": 53.6,
+   "y": 5.3,
+   "partNo": "C34430",
+   "desc": "NUT - drive pulley",
+   "reqd": "1"
+  },
+  {
+   "ref": "4",
+   "x": 70.6,
+   "y": 6.2,
+   "partNo": "113-14",
+   "desc": "BOLT - 1/4” - 20 x 2”",
+   "reqd": "3"
+  },
+  {
+   "ref": "5",
+   "x": 47.3,
+   "y": 12.1,
+   "partNo": "C43831",
+   "desc": "FAN",
+   "reqd": "1"
+  },
+  {
+   "ref": "6",
+   "x": 51.9,
+   "y": 20.3,
+   "partNo": "C43832",
+   "desc": "SPACER - fan",
+   "reqd": "6"
+  },
+  {
+   "ref": "7",
+   "x": 49.9,
+   "y": 25.0,
+   "partNo": "C43833",
+   "desc": "PULLEY - drive",
+   "reqd": "1"
+  },
+  {
+   "ref": "8",
+   "x": 51.7,
+   "y": 31.5,
+   "partNo": "131-71",
+   "desc": "NUT - 1/4” - 20",
+   "reqd": "3"
+  },
+  {
+   "ref": "9",
+   "x": 16.6,
+   "y": 74.3,
+   "partNo": "C34460",
+   "desc": "PUCK - brake",
+   "reqd": "2"
+  },
+  {
+   "ref": "9",
+   "x": 25.1,
+   "y": 79.6,
+   "partNo": "C34460",
+   "desc": "PUCK - brake",
+   "reqd": "2"
+  },
+  {
+   "ref": "10",
+   "x": 39.3,
+   "y": 46.5,
+   "variants": [
+    {
+     "serialNote": "BOLT - 3/8” - 16 x 3-1/4”",
+     "partNo": "113-247",
+     "desc": "BOLT - 3/8” - 16 x 3-1/4”",
+     "reqd": "4"
+    },
+    {
+     "serialNote": "BOLT - 5/16” - 18 x 2-1/4”",
+     "partNo": "113-110",
+     "desc": "BOLT - 5/16” - 18 x 2-1/4”",
+     "reqd": "1"
+    }
+   ]
+  },
+  {
+   "ref": "11",
+   "x": 35.3,
+   "y": 63.9,
+   "variants": [
+    {
+     "serialNote": "NUT - 3/8” - 16 flange lock",
+     "partNo": "131-1352",
+     "desc": "NUT - 3/8” - 16 flange lock",
+     "reqd": "4"
+    },
+    {
+     "serialNote": "NUT - 5/16” - 18 flange lock",
+     "partNo": "131-C2",
+     "desc": "NUT - 5/16” - 18 flange lock",
+     "reqd": "1"
+    }
+   ]
+  },
+  {
+   "ref": "12",
+   "x": 56.9,
+   "y": 42.9,
+   "partNo": "C48217",
+   "desc": "TUBE ASSEMBLY - vent",
+   "reqd": "1"
+  },
+  {
+   "ref": "13",
+   "x": 57.3,
+   "y": 47.7,
+   "partNo": "NSS",
+   "desc": "FITTING - connector 1/2” barb x 9/16” - 18 “O” ring",
+   "reqd": "1"
+  },
+  {
+   "ref": "14",
+   "x": 65.1,
+   "y": 39.0,
+   "partNo": "NSS",
+   "desc": "FITTING - vent",
+   "reqd": "1"
+  },
+  {
+   "ref": "15",
+   "x": 83.2,
+   "y": 79.1,
+   "partNo": "C29305",
+   "desc": "CAP - plastic",
+   "reqd": "2"
+  },
+  {
+   "ref": "16",
+   "x": 69.9,
+   "y": 95.8,
+   "partNo": "132-310",
+   "desc": "PIN - cotter",
+   "reqd": "1"
+  },
+  {
+   "ref": "17",
+   "x": 73.6,
+   "y": 87.3,
+   "partNo": "C34451",
+   "desc": "NUT - castle",
+   "reqd": "1"
+  },
+  {
+   "ref": "18",
+   "x": 63.6,
+   "y": 93.5,
+   "partNo": "C34452",
+   "desc": "WASHER -",
+   "reqd": "1"
+  },
+  {
+   "ref": "19",
+   "x": 20.4,
+   "y": 78.0,
+   "partNo": "C43834",
+   "desc": "DISK - brake",
+   "reqd": "1"
+  },
+  {
+   "ref": "—",
+   "partNo": "C43835",
+   "desc": "KIT - seal, transaxle",
+   "reqd": "1"
+  }
+ ],
+ "footnotes": "*NOTE: HYDRO-GEAR Hydrostat. For other parts and service contact your local Hydro-Gear dealer.",
+ "dotSizePct": 3.68
+}

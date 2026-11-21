@@ -1,0 +1,313 @@
+{
+ "sectionTitle": "Electrical System",
+ "breadcrumb": "Electrical System",
+ "catalogLabel": "Catalog 8-3380",
+ "modelNumbers": "Catalog 8-3380 — Ingersoll 316LGT Compact Tractor",
+ "diagramUrl": "https://cdn.jsdelivr.net/gh/ingersollsteve90-ux/ingersoll-catalog-diagrams@main/8-3380/electrical_system.jpg",
+ "hotspots": [
+  {
+   "ref": "1",
+   "x": 70.5,
+   "y": 54.9,
+   "partNo": "C14537",
+   "desc": "CONNECTOR - headlight",
+   "reqd": "1"
+  },
+  {
+   "ref": "2",
+   "x": 59.7,
+   "y": 33.6,
+   "partNo": "C33022",
+   "desc": "CABLE - battery (+) to solenoid",
+   "reqd": "1"
+  },
+  {
+   "ref": "3",
+   "x": 89.0,
+   "y": 20.0,
+   "partNo": "C31943",
+   "desc": "CABLE - battery (-)",
+   "reqd": "1"
+  },
+  {
+   "ref": "4",
+   "x": 66.4,
+   "y": 50.2,
+   "partNo": "C37272",
+   "desc": "CABLE - starter",
+   "reqd": "1"
+  },
+  {
+   "ref": "5",
+   "x": 17.1,
+   "y": 23.1,
+   "partNo": "C48234",
+   "desc": "HARNESS - seat switch (68” long)",
+   "reqd": "1"
+  },
+  {
+   "ref": "6",
+   "x": 18.0,
+   "y": 26.4,
+   "partNo": "C24813",
+   "desc": "CONNECTOR - wire",
+   "reqd": "1"
+  },
+  {
+   "ref": "7",
+   "x": 17.5,
+   "y": 18.2,
+   "partNo": "C30937",
+   "desc": "CONNECTOR - seat switch",
+   "reqd": "1"
+  },
+  {
+   "ref": "8",
+   "x": 26.4,
+   "y": 42.7,
+   "partNo": "C24460",
+   "desc": "CONNECTOR - ignition switch",
+   "reqd": "1"
+  },
+  {
+   "ref": "9",
+   "x": 38.7,
+   "y": 6.5,
+   "partNo": "C30279",
+   "desc": "CONNECTOR - switch",
+   "reqd": "2"
+  },
+  {
+   "ref": "9",
+   "x": 26.9,
+   "y": 9.6,
+   "partNo": "C30279",
+   "desc": "CONNECTOR - switch",
+   "reqd": "2"
+  },
+  {
+   "ref": "10",
+   "x": 5.8,
+   "y": 31.4,
+   "partNo": "C25338",
+   "desc": "CONNECTOR - harness",
+   "reqd": "2"
+  },
+  {
+   "ref": "10",
+   "x": 66.4,
+   "y": 89.9,
+   "partNo": "C25338",
+   "desc": "CONNECTOR - harness",
+   "reqd": "2"
+  },
+  {
+   "ref": "11",
+   "x": 25.8,
+   "y": 38.3,
+   "partNo": "C31951",
+   "desc": "CONNECTOR - PTO switch, two terminal",
+   "reqd": "1"
+  },
+  {
+   "ref": "12",
+   "x": 29.0,
+   "y": 30.0,
+   "partNo": "C31950",
+   "desc": "CONNECTOR - PTO switch, three terminal",
+   "reqd": "1"
+  },
+  {
+   "ref": "13",
+   "x": 55.6,
+   "y": 26.2,
+   "partNo": "C31947",
+   "desc": "KIT - fuse holder",
+   "reqd": "1"
+  },
+  {
+   "ref": "14",
+   "x": 54.5,
+   "y": 22.6,
+   "partNo": "C30260",
+   "desc": "FUSE - 30 amp",
+   "reqd": "1"
+  },
+  {
+   "ref": "15",
+   "x": 59.5,
+   "y": 86.8,
+   "partNo": "C24813",
+   "desc": "CONNECTOR - wire",
+   "reqd": "1"
+  },
+  {
+   "ref": "16",
+   "x": 59.6,
+   "y": 73.0,
+   "partNo": "C31986",
+   "desc": "KIT - diode",
+   "reqd": "1"
+  },
+  {
+   "ref": "17",
+   "x": 15.6,
+   "y": 4.6,
+   "partNo": "C30938",
+   "desc": "SWITCH - seat",
+   "reqd": "1"
+  },
+  {
+   "ref": "18",
+   "x": 55.2,
+   "y": 34.6,
+   "partNo": "C33024",
+   "desc": "SWITCH - solenoid",
+   "reqd": "1"
+  },
+  {
+   "ref": "19",
+   "x": 78.5,
+   "y": 72.0,
+   "partNo": "C32178",
+   "desc": "HEADLIGHT - see page 39 for repairs",
+   "reqd": "2"
+  },
+  {
+   "ref": "19",
+   "x": 89.2,
+   "y": 67.8,
+   "partNo": "C32178",
+   "desc": "HEADLIGHT - see page 39 for repairs",
+   "reqd": "2"
+  },
+  {
+   "ref": "20",
+   "x": 8.3,
+   "y": 49.0,
+   "partNo": "C43044",
+   "desc": "SWITCH - light",
+   "reqd": "1"
+  },
+  {
+   "ref": "21",
+   "x": 18.3,
+   "y": 31.0,
+   "partNo": "C31937",
+   "desc": "SWITCH - PTO",
+   "reqd": "1"
+  },
+  {
+   "ref": "22",
+   "x": 65.1,
+   "y": 36.9,
+   "partNo": "C41010",
+   "desc": "BATTERY - 12 volt",
+   "reqd": "1"
+  },
+  {
+   "ref": "23",
+   "x": 6.7,
+   "y": 35.4,
+   "partNo": "C30267",
+   "desc": "SWITCH - ignition",
+   "reqd": "1"
+  },
+  {
+   "ref": "24",
+   "x": 39.4,
+   "y": 24.1,
+   "partNo": "C30275",
+   "desc": "SWITCH - inter-lock",
+   "reqd": "2"
+  },
+  {
+   "ref": "24",
+   "x": 47.2,
+   "y": 10.2,
+   "partNo": "C30275",
+   "desc": "SWITCH - inter-lock",
+   "reqd": "2"
+  },
+  {
+   "ref": "25",
+   "x": 86.4,
+   "y": 78.6,
+   "partNo": "C48055",
+   "desc": "CLUTCH - PTO",
+   "reqd": "1"
+  },
+  {
+   "ref": "26",
+   "x": 8.9,
+   "y": 73.1,
+   "partNo": "NSS",
+   "desc": "CARBURETOR - (see your local B&S dealer)",
+   "reqd": "1"
+  },
+  {
+   "ref": "27",
+   "x": 31.9,
+   "y": 77.5,
+   "partNo": "NSS",
+   "desc": "ARMATURE - magneto (see your local B&S dealer)",
+   "reqd": "2"
+  },
+  {
+   "ref": "27",
+   "x": 16.4,
+   "y": 85.6,
+   "partNo": "NSS",
+   "desc": "ARMATURE - magneto (see your local B&S dealer)",
+   "reqd": "2"
+  },
+  {
+   "ref": "28",
+   "x": 26.7,
+   "y": 79.6,
+   "partNo": "C34291",
+   "desc": "PLUG - spark",
+   "reqd": "2"
+  },
+  {
+   "ref": "28",
+   "x": 11.0,
+   "y": 87.7,
+   "partNo": "C34291",
+   "desc": "PLUG - spark",
+   "reqd": "2"
+  },
+  {
+   "ref": "29",
+   "x": 23.4,
+   "y": 91.6,
+   "partNo": "NSS",
+   "desc": "RECTIFIER (see your local B&S dealer)",
+   "reqd": "1"
+  },
+  {
+   "ref": "30",
+   "x": 47.5,
+   "y": 94.0,
+   "partNo": "NSS",
+   "desc": "STATOR (see your local B&S dealer)",
+   "reqd": "1"
+  },
+  {
+   "ref": "31",
+   "x": 79.7,
+   "y": 49.9,
+   "partNo": "NSS",
+   "desc": "STARTER (see your local B&S dealer)",
+   "reqd": "1"
+  },
+  {
+   "ref": "—",
+   "partNo": "C46825",
+   "desc": "HARNESS - wire, main",
+   "reqd": "1"
+  }
+ ],
+ "footnotes": "",
+ "dotSizePct": 3.13
+}

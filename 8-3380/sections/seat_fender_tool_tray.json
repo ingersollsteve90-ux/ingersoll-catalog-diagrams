@@ -1,0 +1,166 @@
+{
+ "sectionTitle": "Seat, Fender and Tool Tray",
+ "breadcrumb": "Seat, Fender and Tool Tray",
+ "catalogLabel": "Catalog 8-3380",
+ "modelNumbers": "Catalog 8-3380 — Ingersoll 316LGT Compact Tractor",
+ "diagramUrl": "https://cdn.jsdelivr.net/gh/ingersollsteve90-ux/ingersoll-catalog-diagrams@main/8-3380/seat_fender_tool_tray.jpg",
+ "hotspots": [
+  {
+   "ref": "1",
+   "x": 54.28,
+   "y": 70.0,
+   "partNo": "C48197",
+   "desc": "SUPPORT - seat, front",
+   "reqd": "1"
+  },
+  {
+   "ref": "2",
+   "x": 9.27,
+   "y": 67.5,
+   "partNo": "C48199",
+   "desc": "SUPPORT - seat, rear",
+   "reqd": "1"
+  },
+  {
+   "ref": "3",
+   "x": 49.74,
+   "y": 58.7,
+   "partNo": "C37017",
+   "desc": "TRAY - tool",
+   "reqd": "1"
+  },
+  {
+   "ref": "4",
+   "x": 62.49,
+   "y": 51.1,
+   "partNo": "C16429",
+   "desc": "PIN - seat hinge",
+   "reqd": "1"
+  },
+  {
+   "ref": "5",
+   "x": 47.62,
+   "y": 14.0,
+   "partNo": "C47979",
+   "desc": "SEAT - operator’s",
+   "reqd": "1"
+  },
+  {
+   "ref": "6",
+   "x": 68.67,
+   "y": 81.3,
+   "partNo": "C48203",
+   "desc": "SHROUD - pulley cover",
+   "reqd": "1"
+  },
+  {
+   "ref": "7",
+   "x": 85.29,
+   "y": 80.7,
+   "partNo": "121-106",
+   "desc": "BOLT - 5/16” x 1/2” flange lock",
+   "reqd": "12"
+  },
+  {
+   "ref": "7",
+   "x": 49.74,
+   "y": 46.2,
+   "partNo": "121-106",
+   "desc": "BOLT - 5/16” x 1/2” flange lock",
+   "reqd": "12"
+  },
+  {
+   "ref": "8",
+   "x": 47.62,
+   "y": 36.1,
+   "partNo": "C47981",
+   "desc": "HINGE ASSEMBLY - seat",
+   "reqd": "1"
+  },
+  {
+   "ref": "9",
+   "x": 11.2,
+   "y": 55.6,
+   "partNo": "C29305",
+   "desc": "CAP - spring",
+   "reqd": "2"
+  },
+  {
+   "ref": "10",
+   "x": 11.59,
+   "y": 44.3,
+   "partNo": "C29306",
+   "desc": "SPRING - seat",
+   "reqd": "2"
+  },
+  {
+   "ref": "11",
+   "x": 12.65,
+   "y": 52.2,
+   "partNo": "113-102",
+   "desc": "BOLT - 5/16” - 18 x 3/4”",
+   "reqd": "2"
+  },
+  {
+   "ref": "12",
+   "x": 24.44,
+   "y": 53.9,
+   "partNo": "131-911",
+   "desc": "NUT - 5/16” - 18 flange lock",
+   "reqd": "6"
+  },
+  {
+   "ref": "12",
+   "x": 12.56,
+   "y": 35.2,
+   "partNo": "131-911",
+   "desc": "NUT - 5/16” - 18 flange lock",
+   "reqd": "6"
+  },
+  {
+   "ref": "13",
+   "x": 86.16,
+   "y": 53.5,
+   "variants": [
+    {
+     "serialNote": "R.H.",
+     "partNo": "C48227",
+     "desc": "FENDER - R.H.",
+     "reqd": "1"
+    },
+    {
+     "serialNote": "shown",
+     "partNo": "C48226",
+     "desc": "FENDER - L.H. (shown)",
+     "reqd": "1"
+    }
+   ]
+  },
+  {
+   "ref": "14",
+   "x": 64.04,
+   "y": 76.7,
+   "partNo": "C31597",
+   "desc": "SCREW - 1/4” - 20 x 1/2”",
+   "reqd": "4"
+  },
+  {
+   "ref": "15",
+   "x": 48.1,
+   "y": 31.5,
+   "partNo": "C47978",
+   "desc": "KIT - seat adjusters (includes tracks, screws and spacers)",
+   "reqd": "1"
+  },
+  {
+   "ref": "16",
+   "x": 74.86,
+   "y": 19.5,
+   "partNo": "C30942",
+   "desc": "REFLECTOR - red, rear fender",
+   "reqd": "2"
+  }
+ ],
+ "footnotes": "",
+ "dotSizePct": 3.39
+}

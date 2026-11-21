@@ -1,0 +1,203 @@
+{
+ "sectionTitle": "Brake",
+ "breadcrumb": "Brake",
+ "catalogLabel": "Catalog 8-3380",
+ "modelNumbers": "Catalog 8-3380 — Ingersoll 316LGT Compact Tractor",
+ "diagramUrl": "https://cdn.jsdelivr.net/gh/ingersollsteve90-ux/ingersoll-catalog-diagrams@main/8-3380/brake.jpg",
+ "hotspots": [
+  {
+   "ref": "1",
+   "x": 87.2,
+   "y": 76.3,
+   "partNo": "C48160",
+   "desc": "PEDAL - brake",
+   "reqd": "1"
+  },
+  {
+   "ref": "2",
+   "x": 48.5,
+   "y": 59.0,
+   "partNo": "131-934",
+   "desc": "NUT - 1/4” - 20 flange lock",
+   "reqd": "4"
+  },
+  {
+   "ref": "3",
+   "x": 48.1,
+   "y": 26.1,
+   "partNo": "121-21",
+   "desc": "BOLT - 1/4” - 20 x 1/2” flange lock",
+   "reqd": "4"
+  },
+  {
+   "ref": "4",
+   "x": 75.0,
+   "y": 86.7,
+   "partNo": "195-533",
+   "desc": "WASHER - .531” x 1.062”",
+   "reqd": "1"
+  },
+  {
+   "ref": "5",
+   "x": 61.2,
+   "y": 61.4,
+   "partNo": "C48163",
+   "desc": "LINK - clutch/brake",
+   "reqd": "1"
+  },
+  {
+   "ref": "6",
+   "x": 65.5,
+   "y": 72.8,
+   "partNo": "132-310",
+   "desc": "PIN - cotter 1/8” x 1”",
+   "reqd": "2"
+  },
+  {
+   "ref": "6",
+   "x": 78.3,
+   "y": 40.2,
+   "partNo": "132-310",
+   "desc": "PIN - cotter 1/8” x 1”",
+   "reqd": "2"
+  },
+  {
+   "ref": "7",
+   "x": 43.5,
+   "y": 24.9,
+   "partNo": "C40716",
+   "desc": "BEARING - side flange",
+   "reqd": "1"
+  },
+  {
+   "ref": "8",
+   "x": 27.3,
+   "y": 24.6,
+   "partNo": "C21942",
+   "desc": "SPRING - extension",
+   "reqd": "1"
+  },
+  {
+   "ref": "9",
+   "x": 33.6,
+   "y": 19.8,
+   "partNo": "132-320",
+   "desc": "PIN - cotter 3/32” x 3/4”",
+   "reqd": "1"
+  },
+  {
+   "ref": "10",
+   "x": 64.0,
+   "y": 14.6,
+   "partNo": "C48070",
+   "desc": "ACTUATOR - parking brake",
+   "reqd": "1"
+  },
+  {
+   "ref": "11",
+   "x": 20.8,
+   "y": 89.5,
+   "partNo": "141-4",
+   "desc": "PIN - clevis 3/8” x 1.06”",
+   "reqd": "1"
+  },
+  {
+   "ref": "12",
+   "x": 8.6,
+   "y": 78.3,
+   "partNo": "132-321",
+   "desc": "PIN - cotter 3/32” x 1”",
+   "reqd": "1"
+  },
+  {
+   "ref": "13",
+   "x": 9.9,
+   "y": 35.3,
+   "partNo": "138-92",
+   "desc": "PIN - roll 3/16” x 3/4”",
+   "reqd": "2"
+  },
+  {
+   "ref": "14",
+   "x": 86.2,
+   "y": 20.5,
+   "partNo": "C31975",
+   "desc": "PAD - brake pedal",
+   "reqd": "1"
+  },
+  {
+   "ref": "15",
+   "x": 72.3,
+   "y": 47.4,
+   "partNo": "C30768",
+   "desc": "NUT - push on",
+   "reqd": "1"
+  },
+  {
+   "ref": "16",
+   "x": 58.9,
+   "y": 18.9,
+   "partNo": "C48118",
+   "desc": "LATCH - parking brake",
+   "reqd": "1"
+  },
+  {
+   "ref": "17",
+   "x": 68.5,
+   "y": 9.7,
+   "partNo": "131-1352",
+   "desc": "NUT - 3/8” - 16 flange",
+   "reqd": "1"
+  },
+  {
+   "ref": "18",
+   "x": 75.9,
+   "y": 20.5,
+   "partNo": "C37744",
+   "desc": "SPRING - compression",
+   "reqd": "1"
+  },
+  {
+   "ref": "19",
+   "x": 11.9,
+   "y": 52.5,
+   "partNo": "C48068",
+   "desc": "ROD - brake",
+   "reqd": "1"
+  },
+  {
+   "ref": "20",
+   "x": 16.2,
+   "y": 57.0,
+   "partNo": "129-163",
+   "desc": "NUT - 3/8” - 24 jam lock",
+   "reqd": "1"
+  },
+  {
+   "ref": "21",
+   "x": 25.4,
+   "y": 86.5,
+   "partNo": "C28978",
+   "desc": "YOLK - clevis 3/8”",
+   "reqd": "1"
+  },
+  {
+   "ref": "22",
+   "x": 37.9,
+   "y": 61.6,
+   "partNo": "C48164",
+   "desc": "SHAFT - clutch/brake",
+   "reqd": "1"
+  },
+  {
+   "ref": "23",
+   "x": 33.5,
+   "y": 71.9,
+   "partNo": "219-403",
+   "desc": "FITTING - grease 1/4”",
+   "reqd": "1"
+  }
+ ],
+ "footnotes": "",
+ "dotSizePct": 3.36
+}
